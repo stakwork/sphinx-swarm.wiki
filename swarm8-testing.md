@@ -20,7 +20,7 @@ ssh -i sphinx-instances.pem admin@34.224.214.213
 
 `cd sphinx-swarm`
 
-To delete everything and start fresh, you can run `./clear_all_danger.sh`. This deletes all containers and volumes.
+To delete everything and start fresh, you can run `./clear_all_danger.sh`. This deletes all containers and volumes, and deletes your stack/config.yaml file.
 
 The to restart everything, you can just run `./restart.sh`. On a blank swarm, this creates a default stack of external bitcoind + CLN + proxy + relay + second brain images
 
