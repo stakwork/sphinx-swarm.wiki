@@ -14,6 +14,8 @@ ROCKET_PORT=8008
 
 Then `cd vls-mqtt` and run the external signer with `cargo run`
 
+If you change the seed or network, you'll need to clear the signer DB with `./clear.sh`
+
 ### start the swarm
 
 ssh -i sphinx-instances.pem admin@34.224.214.213
