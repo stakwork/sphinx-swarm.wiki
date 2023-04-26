@@ -24,6 +24,6 @@ To delete everything and start fresh, you can run `./clear_all_danger.sh`
 
 The to restart everything, you can just run `./restart.sh`
 
-### what to test
+### how to test
 
 You should see `MQTT connected` in the external signer process. You can tail logs with `docker logs cln.sphinx` or any of the other images. The dashboard is at `app.swarm8.sphinx.chat` 
