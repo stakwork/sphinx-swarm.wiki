@@ -10,7 +10,10 @@
 
 `sudo npm install pm2 -g`
 
-### create the pm2 ecosystem file: `vi ecosystem.config.js`
+### create the pm2 ecosystem file: 
+
+`vi ecosystem.config.js`
+
 ```js
 module.exports = {
   apps: [
