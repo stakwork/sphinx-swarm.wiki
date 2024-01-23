@@ -33,3 +33,6 @@ module.exports = {
 
 `pm2 start ecosystem.config.js`
 
+### View logs
+`pm2 logs 0` sometimes it might not be `0` use `pm2 list` to find the process `id` number the restarter server is running on
+
