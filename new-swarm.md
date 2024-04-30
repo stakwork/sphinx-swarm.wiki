@@ -33,3 +33,5 @@ EXTERNAL_LND_CERT=xxx
 ```
 
 - `./restart-second-brain.sh`
+
+It will take a few minutes for the newly created SSL certs to propogate
