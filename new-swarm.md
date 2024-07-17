@@ -32,6 +32,8 @@ EXTERNAL_LND_ADDRESS=xxx
 EXTERNAL_LND_CERT=xxx
 ```
 
+If you want a custom domain (like hello.sphinx.chat), add NAV_BOLTWALL_SHARED_HOST to the .env also, and create a route53 A record for it. 
+
 - `./restart-second-brain.sh`
 
 It will take a few minutes for the newly created SSL certs to propagate
