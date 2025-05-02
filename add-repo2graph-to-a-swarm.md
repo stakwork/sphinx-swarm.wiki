@@ -15,3 +15,7 @@ Add repo2graph service to swarm config:
 ```
 
 But change `572244` to the swarm number
+
+Then restart the swarm
+
+`./restart-second-brain.sh`
