@@ -14,7 +14,7 @@ Add repo2graph service to swarm config:
   - boltwall
 ```
 
-But change `572244` to the swarm number
+But change `572244` to the swarm vanity address
 
 Then restart the swarm
 
